@@ -1,0 +1,12 @@
+{
+  "name": "api-rest",
+  "version": "1.0.0",
+  "description": "API RESTful em Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
